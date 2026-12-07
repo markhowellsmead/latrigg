@@ -377,8 +377,8 @@
 			"fluid": true,
 			"fontFamilies": [
 				{
-					"fontFamily": "'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif",
-					"name": "Primary",
+					"fontFamily": "freight-text-pro-1, freight-text-pro-2, serif",
+					"name": "Freight Text Pro",
 					"slug": "primary"
 				},
 				{
