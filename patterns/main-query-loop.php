@@ -6,10 +6,10 @@
  * Inserter: no
  */
 ?>
-<!-- wp:query {"queryId":0,"query":{"perPage":21,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"layout":{"type":"constrained","justifyContent":"center","contentSize":"64rem","wideSize":"90rem"}} -->
-<div class="wp-block-query"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|xlarge"}},"layout":{"type":"constrained","wideSize":"90rem","contentSize":"64rem"}} -->
-	<div class="wp-block-group alignwide"><!-- wp:group {"align":"wide","className":"c-archive__header","style":{"spacing":{"blockGap":"var:preset|spacing|regular"}}} -->
-		<div class="wp-block-group alignwide c-archive__header"><!-- wp:query-title {"type":"archive"} /-->
+<!-- wp:query {"queryId":0,"query":{"perPage":21,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-query"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|xlarge"}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide"><!-- wp:group {"className":"c-archive__header","style":{"spacing":{"blockGap":"var:preset|spacing|regular"}}} -->
+		<div class="wp-block-group c-archive__header"><!-- wp:query-title {"type":"archive"} /-->
 
 			<!-- wp:group {"layout":{"type":"constrained","justifyContent":"left"}} -->
 			<div class="wp-block-group"><!-- wp:term-description /--></div>

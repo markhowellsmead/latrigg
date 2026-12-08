@@ -59,9 +59,9 @@
 	}
 
 	&__inner {
-		max-width: var(--main--max-width);
-		margin-left: auto;
-		margin-right: auto;
+		@media screen and (min-width: 64.5rem) {
+			padding-inline: 0 !important; // override the inline padding set in the block editor
+		}
 	}
 
 	a {
