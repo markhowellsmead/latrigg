@@ -403,27 +403,30 @@
 			],
 			"fontSizes": [
 				{
-					"fluid": false,
+					"fluid": {
+						"max": "0.9861rem",
+						"min": "0.9261rem"
+					},
 					"name": "Small",
-					"size": "14px",
+					"size": "0.9861rem",
 					"slug": "small"
 				},
 				{
 					"fluid": {
-						"max": "1.078125rem",
-						"min": "0.9375rem"
+						"max": "1.0847rem",
+						"min": "0.9882rem"
 					},
 					"name": "Smaller",
-					"size": "15px",
+					"size": "1.0847rem",
 					"slug": "smaller"
 				},
 				{
 					"fluid": {
-						"max": "1.125rem",
-						"min": "1rem"
+						"max": "1.1932rem",
+						"min": "1.0544rem"
 					},
 					"name": "Regular",
-					"size": "18px",
+					"size": "1.1932rem",
 					"slug": "regular"
 				},
 				{
@@ -432,52 +435,52 @@
 						"min": "1.125rem"
 					},
 					"name": "Medium",
-					"size": "22px",
+					"size": "1.3125rem",
 					"slug": "medium"
 				},
 				{
 					"fluid": {
-						"max": "1.7rem",
-						"min": "1.3125rem"
+						"max": "1.575rem",
+						"min": "1.2656rem"
 					},
 					"name": "Large",
-					"size": "24px",
+					"size": "1.575rem",
 					"slug": "large"
 				},
 				{
 					"fluid": {
-						"max": "1.95rem",
-						"min": "1.5rem"
+						"max": "1.89rem",
+						"min": "1.4238rem"
 					},
 					"name": "Extra large",
-					"size": "28px",
+					"size": "1.89rem",
 					"slug": "xlarge"
 				},
 				{
 					"fluid": {
-						"max": "2.275rem",
-						"min": "1.75rem"
+						"max": "2.268rem",
+						"min": "1.6018rem"
 					},
 					"name": "Extra extra large",
-					"size": "32px",
+					"size": "2.268rem",
 					"slug": "xxlarge"
 				},
 				{
 					"fluid": {
-						"max": "2.6rem",
-						"min": "2rem"
+						"max": "2.7216rem",
+						"min": "1.802rem"
 					},
 					"name": "Huge",
-					"size": "40px",
+					"size": "2.7216rem",
 					"slug": "huge"
 				},
 				{
 					"fluid": {
-						"max": "3.9rem",
-						"min": "3rem"
+						"max": "3.9191rem",
+						"min": "2.2807rem"
 					},
 					"name": "Slammer",
-					"size": "64px",
+					"size": "3.9191rem",
 					"slug": "slammer"
 				}
 			]
