@@ -6,9 +6,15 @@
 // }
 
 // Extra breathing room around wide/full images and covers within
-// the post content, on screens with enough height.
+// the post content, on screens with enough height. Also wide groups and
+// wide columns which only contain images. The "only images" conditions are
+// wrapped in :where() so that these selectors are no more specific than the
+// adjacency rules below. Only child combinators inside :has(): the minifier
+// drops descendant spaces there.
 @media screen and (min-height: 65rem) {
-	.wp-block-post-content> :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child) {
+	.wp-block-post-content> :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child),
+	.wp-block-post-content> .wp-block-group.alignwide:where(:has(> .wp-block-image):not(:has(> :not(.wp-block-image)))):not(:first-child):not(:last-child),
+	.wp-block-post-content> .wp-block-columns.alignwide:where(:has(> .wp-block-column > .wp-block-image):not(:has(> .wp-block-column > :not(.wp-block-image)))):not(:first-child):not(:last-child) {
 		margin-block: 5rem;
 	}
 }
