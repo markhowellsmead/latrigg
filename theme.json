@@ -440,6 +440,15 @@
 				},
 				{
 					"fluid": {
+						"max": "1.4375rem",
+						"min": "1.1932rem"
+					},
+					"name": "Medium large",
+					"size": "1.4375rem",
+					"slug": "medium-large"
+				},
+				{
+					"fluid": {
 						"max": "1.575rem",
 						"min": "1.2656rem"
 					},
