@@ -65,6 +65,11 @@
 
 	@media screen and (max-width:89.9375em) {
 		min-height: 75vh !important;
+
+		// A fixed aspect ratio plus this min-height widens the cover beyond the viewport
+		&.has-aspect-ratio {
+			aspect-ratio: unset !important;
+		}
 	}
 }
 
