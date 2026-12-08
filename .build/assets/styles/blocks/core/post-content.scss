@@ -4,3 +4,24 @@
 // .wp-block-post-content {
 // 	@extend .h-stack;
 // }
+
+// Extra breathing room around wide/full images and covers within
+// the post content, on screens with enough height.
+@media screen and (min-height: 65rem) {
+	.wp-block-post-content> :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child) {
+		margin-block: 5rem;
+	}
+}
+
+// Wide images and wide columns directly next to each other keep the
+// regular block spacing between them, not the extra space above.
+// (Same specificity as the rule above, so these must stay after it.)
+$wide-media: ':is(.wp-block-image, .wp-block-columns).alignwide';
+
+.wp-block-post-content> #{$wide-media}:has(+ #{$wide-media}) {
+	margin-block-end: 0;
+}
+
+.wp-block-post-content> #{$wide-media} + #{$wide-media} {
+	margin-block-start: var(--wp--style--block-gap);
+}
