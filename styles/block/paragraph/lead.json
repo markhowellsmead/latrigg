@@ -9,6 +9,7 @@
 			"text": "var(--wp--preset--color--heading-color)"
 		},
 		"typography": {
+			"fontSize": "var(--wp--preset--font-size--medium-large)",
 			"fontWeight": "500"
 		}
 	}
