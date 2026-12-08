@@ -78,3 +78,17 @@
 		opacity: .5 !important;
 	}
 }
+
+// Layered text shadow, matching the page teaser cover cards (must-use plugin):
+// a crisp edge, a slightly wider layer for contrast and soft diffuse layers.
+// Three classes to override the generic .with--text-shadow.
+.wp-block-cover.is-style-cover-post-header.with--text-shadow {
+	--cover-shadow-hue: 260;
+	--cover-shadow-chroma: 0.03;
+
+	text-shadow:
+		0 1px 1px oklch(14% var(--cover-shadow-chroma) var(--cover-shadow-hue) / 55%),
+		0 0 2px oklch(14% var(--cover-shadow-chroma) var(--cover-shadow-hue) / 40%),
+		0 2px 8px oklch(18% var(--cover-shadow-chroma) var(--cover-shadow-hue) / 35%),
+		0 6px 24px oklch(22% var(--cover-shadow-chroma) var(--cover-shadow-hue) / 30%);
+}
