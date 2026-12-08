@@ -12,12 +12,12 @@
 
 		.single-post .wp-block-post-content>&,
 		.single-page .wp-block-post-content>& {
-			max-width: calc(var(--wp--style--global--content-size) + 2rem);
-
-			img {
-				@media screen and (min-width: 50rem) {
-					transform: translateX(1rem);
-				}
+			// Align left edge with the text, extend up to 4rem to the right.
+			// !important to override the core constrained layout margins.
+			@media screen and (min-width: 50rem) {
+				max-width: calc(var(--wp--style--global--content-size) + 4rem);
+				margin-left: calc((max(100%, var(--wp--style--global--content-size)) - var(--wp--style--global--content-size)) / 2) !important; // never negative; no 0 literal, which the minifier would break
+				margin-right: auto !important;
 			}
 		}
 	}
@@ -39,11 +39,5 @@
 .wp-lightbox-container {
 	button {
 		opacity: 1 !important;
-	}
-}
-
-body.post-template-single-image-left-text-right .wp-block-image:not(.alignwide):not(.alignfull) img {
-	@media screen and (min-width: 50rem) {
-		transform: translateX(0) !important;
 	}
 }
