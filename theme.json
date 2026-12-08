@@ -197,7 +197,7 @@
 					"slug": "body-text"
 				},
 				{
-					"color": "rgba(28 45 51)",
+					"color": "rgba(28,45,51,.9)",
 					"name": "Heading text",
 					"slug": "heading-color"
 				},

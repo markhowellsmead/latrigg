@@ -5,8 +5,11 @@
 	"title": "Lead",
 	"blockTypes": ["core/paragraph"],
 	"styles": {
+		"color": {
+			"text": "var(--wp--preset--color--heading-color)"
+		},
 		"typography": {
-			"fontSize": "var(--wp--preset--font-size--large)"
+			"fontWeight": "500"
 		}
 	}
 }
