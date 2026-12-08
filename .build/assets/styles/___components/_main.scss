@@ -36,9 +36,19 @@
 		--main--padding-inline: 0;
 	}
 
+	// Single posts with a featured image at the top of the header:
+	// the image starts directly below the masthead.
+	// (.01px, not 0: the minifier turns 0px into a bare 0, which is invalid
+	// in the calc() above. It also drops descendant spaces inside :has(),
+	// so only child combinators are used there.)
+	body.single-post &:has(> .c-post-header > .wp-block-sht-primary-media > .wp-block-sht-primary-media__figure),
+	body.single-post &:has(> .c-post-header > .wp-block-group > .wp-block-sht-primary-media > .wp-block-sht-primary-media__figure),
+	body.single-post &:has(> .wp-block-cover:first-child),
 	body.post-template-single-image-left-text-right & {
-		@media screen and (min-width: 48.875em) {
-			--main--offset: 0;
+		--main--offset: .01px;
+
+		> .c-post-header {
+			padding-top: 0 !important; // override the block's inline padding
 		}
 	}
 
