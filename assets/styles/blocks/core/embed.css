@@ -11,6 +11,10 @@ figcaption a {
   display: inline;
 }
 
+:is(.wp-block-image, .wp-block-embed, .wp-block-video, .wp-block-audio) figcaption {
+  margin-bottom: 0;
+}
+
 @container mediablock (min-width: 30rem) {
   figcaption {
     text-wrap-style: balance;
@@ -25,4 +29,4 @@ figcaption a {
 .wp-block-embed figcaption a {
   display: inline;
 }
-/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIl9fX19fZWxlbWVudHMvX2ZpZ2NhcHRpb24uc2NzcyIsImJsb2Nrcy9jb3JlL2VtYmVkLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDQztFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNDOzs7QUFJRjtFQUNDO0lBQ0M7OztBQ2RGO0VBQ0M7O0FBRUE7RUFDQzs7QUFHRDtFQUNDIiwiZmlsZSI6ImJsb2Nrcy9jb3JlL2VtYmVkLmNzcyJ9 */
+/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIl9fX19fZWxlbWVudHMvX2ZpZ2NhcHRpb24uc2NzcyIsImJsb2Nrcy9jb3JlL2VtYmVkLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDQztFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNDOzs7QUFNRjtFQUNDOzs7QUFHRDtFQUNDO0lBQ0M7OztBQ3BCRjtFQUNDOztBQUVBO0VBQ0M7O0FBR0Q7RUFDQyIsImZpbGUiOiJibG9ja3MvY29yZS9lbWJlZC5jc3MifQ== */

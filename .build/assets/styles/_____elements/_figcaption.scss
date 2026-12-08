@@ -12,6 +12,12 @@ figcaption {
 	}
 }
 
+// Core sets margin-bottom: 1em with .wp-block-* :where(figcaption), which
+// is more specific than the plain figcaption selector above.
+:is(.wp-block-image, .wp-block-embed, .wp-block-video, .wp-block-audio) figcaption {
+	margin-bottom: 0;
+}
+
 @container mediablock (min-width: 30rem) {
 	figcaption {
 		text-wrap-style: balance;
