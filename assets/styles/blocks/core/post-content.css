@@ -58,7 +58,9 @@
  * This version mark@sayhello.ch 7.4.2022
  */
 @media screen and (min-height: 65rem) {
-  .wp-block-post-content > :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child) {
+  .wp-block-post-content > :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child),
+  .wp-block-post-content > .wp-block-group.alignwide:where(:has(> .wp-block-image):not(:has(> :not(.wp-block-image)))):not(:first-child):not(:last-child),
+  .wp-block-post-content > .wp-block-columns.alignwide:where(:has(> .wp-block-column > .wp-block-image):not(:has(> .wp-block-column > :not(.wp-block-image)))):not(:first-child):not(:last-child) {
     margin-block: 5rem;
   }
 }
@@ -69,4 +71,4 @@
 .wp-block-post-content > :is(.wp-block-image, .wp-block-columns).alignwide + :is(.wp-block-image, .wp-block-columns).alignwide {
   margin-block-start: var(--wp--style--block-gap);
 }
-/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIl9fX19fZWxlbWVudHMvX3N0YWNrLnNjc3MiLCJfX19fX2VsZW1lbnRzL19ndXR0ZXJlZC5zY3NzIiwiYmxvY2tzL2NvcmUvcG9zdC1jb250ZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBSUE7RUFDQzs7QUFFQTtFQUNDO0VBQ0E7O0FBRUE7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOzs7QUN0REg7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FDU0E7RUFDQztJQUNDOzs7QUFTRjtFQUNDOzs7QUFHRDtFQUNDIiwiZmlsZSI6ImJsb2Nrcy9jb3JlL3Bvc3QtY29udGVudC5jc3MifQ== */
+/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIl9fX19fZWxlbWVudHMvX3N0YWNrLnNjc3MiLCJfX19fX2VsZW1lbnRzL19ndXR0ZXJlZC5zY3NzIiwiYmxvY2tzL2NvcmUvcG9zdC1jb250ZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBSUE7RUFDQzs7QUFFQTtFQUNDO0VBQ0E7O0FBRUE7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOzs7QUN0REg7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FDYUE7RUFDQztBQUFBO0FBQUE7SUFHQzs7O0FBU0Y7RUFDQzs7O0FBR0Q7RUFDQyIsImZpbGUiOiJibG9ja3MvY29yZS9wb3N0LWNvbnRlbnQuY3NzIn0= */
