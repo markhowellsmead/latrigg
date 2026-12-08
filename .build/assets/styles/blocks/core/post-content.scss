@@ -4,3 +4,11 @@
 // .wp-block-post-content {
 // 	@extend .h-stack;
 // }
+
+// Extra breathing room around wide/full images and covers within
+// the post content, on screens with enough height.
+@media screen and (min-height: 65rem) {
+	.wp-block-post-content> :is(.wp-block-image, .wp-block-cover):is(.alignwide, .alignfull):not(:first-child):not(:last-child) {
+		margin-block: 5rem;
+	}
+}
