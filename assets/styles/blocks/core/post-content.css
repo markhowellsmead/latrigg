@@ -64,11 +64,11 @@
     margin-block: 5rem;
   }
 }
-.wp-block-post-content > :is(.wp-block-image, .wp-block-columns).alignwide:has(+ :is(.wp-block-image, .wp-block-columns).alignwide) {
+.wp-block-post-content > :is(.wp-block-image, .wp-block-group, .wp-block-columns).alignwide:has(+ :is(.wp-block-image, .wp-block-group, .wp-block-columns).alignwide) {
   margin-block-end: 0;
 }
 
-.wp-block-post-content > :is(.wp-block-image, .wp-block-columns).alignwide + :is(.wp-block-image, .wp-block-columns).alignwide {
+.wp-block-post-content > :is(.wp-block-image, .wp-block-group, .wp-block-columns).alignwide + :is(.wp-block-image, .wp-block-group, .wp-block-columns).alignwide {
   margin-block-start: var(--wp--style--block-gap);
 }
 /*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIl9fX19fZWxlbWVudHMvX3N0YWNrLnNjc3MiLCJfX19fX2VsZW1lbnRzL19ndXR0ZXJlZC5zY3NzIiwiYmxvY2tzL2NvcmUvcG9zdC1jb250ZW50LnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBSUE7RUFDQzs7QUFFQTtFQUNDO0VBQ0E7O0FBRUE7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOztBQUtEO0VBQ0M7O0FBS0Q7RUFDQzs7QUFLRDtFQUNDOzs7QUN0REg7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FDYUE7RUFDQztBQUFBO0FBQUE7SUFHQzs7O0FBU0Y7RUFDQzs7O0FBR0Q7RUFDQyIsImZpbGUiOiJibG9ja3MvY29yZS9wb3N0LWNvbnRlbnQuY3NzIn0= */
